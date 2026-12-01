@@ -1,0 +1,25 @@
+
+# Gizli API anahtarlari
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python sanal ortami
+.venv/
+venv/
+
+# Python gecici dosyalari
+__pycache__/
+*.pyc
+
+# Editor ve sistem dosyalari
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Arsiv ve kisisel rapor dosyalari
+*.zip
+*.rar
+CINEFLIX_Rapor.pdf
+CINEFLIX_Rapor.docx
